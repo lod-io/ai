@@ -1,5 +1,16 @@
 # @ai-sdk/gateway
 
+## 4.0.181
+
+### Patch Changes
+
+- 359f0de: chore(gateway): share warning schema between models to reduce bundle size
+- f95e48f: fix(provider/gateway): advertise no provider options for router models in the gateway model catalog
+
+  `gatewayModelCapabilities` reports router models such as `vercel/auto` with no providers and no per-model options, since the model that serves a request varies. `gateway` provider options can still be passed to them.
+
+- 37d7414: chore(gateway): share failed response handler between requests to reduce bundle size
+
 ## 4.0.180
 
 ### Patch Changes
